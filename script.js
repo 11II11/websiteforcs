@@ -157,3 +157,4 @@ document.querySelectorAll("main section[id]").forEach(s => observer.observe(s));
 
 // The page is built by JS, so jump to #section after it exists
 if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+<img src="/avaatarsss.jpg" alt="Talabsho"></img>
